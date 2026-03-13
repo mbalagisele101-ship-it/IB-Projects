@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IB Project Hub</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #e8f4fb;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(90deg, #6ea8d8, #f7a4c1);
+  color: white;
+}
+
+/* PROJECT SELECTION */
+.project-options {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  width: 250px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+.project-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.project-card h3 {
+  color: #e15b9a;
+  margin: 15px;
+}
+
+.project-card p {
+  margin: 0 15px 20px;
+  color: #333;
+}
+
+/* PROJECT CONTENT */
+.project-content {
+  display: none;
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  color: #e15b9a;
+}
+
+.answer-tip {
+  color: #e15b9a;
+  font-style: italic;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #6ea8d8;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(90deg, #6ea8d8, #f7a4c1);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+footer .footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+footer .footer-links a:hover {
+  text-decoration: underline;
+}
+
+footer .footer-bottom {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #fdfdfd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>IB Project Hub</h1>
+<p>Official MYP Project Guide</p>
+</header>
+
+<!-- PROJECT SELECTION -->
+<div id="menu" class="project-options">
+  <div class="project-card" onclick="openProject('personal')">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+    <h3>Personal Project</h3>
+    <p>The final MYP independent project.</p>
+  </div>
+
+  <div class="project-card" onclick="openProject('community')">
+    <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d">
+    <h3>Community Project</h3>
+    <p>Students work together to help their community.</p>
+  </div>
+
+  <div class="project-card" onclick="openProject('service')">
+    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5">
+    <h3>Service as Action</h3>
+    <p>Applying classroom learning to real life.</p>
+  </div>
+</div>
+
+<!-- PERSONAL PROJECT -->
+<div id="personal" class="project-content">
+<button onclick="goBack()">← Back</button>
+<h2>Personal Project</h2>
+
+<div class="card">
+<h3>1. What is the Personal Project?</h3>
+<p>The Personal Project is an independent project completed in MYP Year 5. It allows students to explore a topic of personal interest, demonstrating research, creativity, critical thinking, and problem-solving skills. It is a culmination of all MYP learning and encourages students to manage their time effectively and produce a meaningful product that showcases their knowledge and abilities.</p>
+<div class="answer-tip">Tip: Choose a topic that excites you and keeps you motivated throughout the process.</div>
+</div>
+
+<div class="card">
+<h3>2. Why is goal setting important?</h3>
+<p>Goal setting provides clarity and direction. It helps students focus on achievable outcomes, plan effectively, and stay organized during the months-long project. Well-defined goals also help measure progress, reflect on learning, and make necessary adjustments to improve results.</p>
+<div class="answer-tip">Tip: Use SMART goals (Specific, Measurable, Achievable, Relevant, Time-bound) and revisit them weekly.</div>
+</div>
+
+<div class="card">
+<h3>3. How to choose a topic?</h3>
+<p>Choosing a topic involves identifying personal interests, skills, and challenges. It should be meaningful, feasible, and allow creativity. A good topic keeps students engaged and enables them to produce a unique and high-quality product while demonstrating learning across multiple areas.</p>
+<div class="answer-tip">Tip: Brainstorm multiple ideas, evaluate their feasibility, and pick the one that inspires you most.</div>
+</div>
+
+<div class="card">
+<h3>4. What research is required?</h3>
+<p>Research supports understanding the topic and informs the creation of the product. Students must consult books, articles, websites, and experts to gather reliable information. Documenting sources carefully ensures credibility and allows for thorough analysis and reflection.</p>
+<div class="answer-tip">Tip: Organize your research in a notebook or digital tool to track notes and citations efficiently.</div>
+</div>
+
+<div class="card">
+<h3>5. How should planning be done?</h3>
+<p>Planning breaks the project into clear, manageable steps with deadlines and milestones. It helps students allocate time for research, product creation, and reflection, ensuring consistent progress. Good planning also anticipates potential obstacles and prepares strategies to overcome them.</p>
+<div class="answer-tip">Tip: Use visual aids like timelines or calendars to monitor tasks and deadlines.</div>
+</div>
+
+<div class="card">
+<h3>6. What is the product?</h3>
+<p>The product is the tangible outcome that demonstrates the learning process and achievement of goals. It could be a report, artwork, model, or presentation. The product should reflect the student’s understanding, creativity, and effort, and clearly communicate the intended purpose.</p>
+<div class="answer-tip">Tip: Focus on quality and alignment with your goal rather than quantity alone.</div>
+</div>
+
+<div class="card">
+<h3>7. How is reflection done?</h3>
+<p>Reflection involves analyzing progress, challenges, and personal growth throughout the project. Students consider what strategies worked, how obstacles were overcome, and what skills were developed. Reflection provides insight into the learning process and informs future projects.</p>
+<div class="answer-tip">Tip: Maintain a journal to write detailed reflections at each milestone.</div>
+</div>
+
+<div class="card">
+<h3>8. How is success measured?</h3>
+<p>Success is assessed based on the achievement of goals, the quality of the product, the use of research and skills, and the student’s ability to reflect effectively. Meeting deadlines and demonstrating growth in knowledge and personal attributes are key indicators of success.</p>
+<div class="answer-tip">Tip: Review IB MYP rubrics regularly to ensure all criteria are addressed.</div>
+</div>
+
+<div class="card">
+<h3>9. What is the role of the supervisor?</h3>
+<p>The supervisor guides the student through the project, providing advice, feedback, and ensuring alignment with IB requirements. They support goal setting, research planning, and reflection while encouraging independent work and critical thinking.</p>
+<div class="answer-tip">Tip: Take notes during meetings and ask questions to gain the most from their guidance.</div>
+</div>
+
+<div class="card">
+<h3>10. Skills developed?</h3>
+<p>Students develop research, critical thinking, problem-solving, creativity, communication, time management, and reflection skills. These are valuable academically and personally, preparing students for future learning and challenges.</p>
+<div class="answer-tip">Tip: Track the skills you develop to include them in your final reflection.</div>
+</div>
+</div>
+
+<!-- COMMUNITY PROJECT -->
+<div id="community" class="project-content">
+<button onclick="goBack()">← Back</button>
+<h2>Community Project</h2>
+
+<div class="card">
+<h3>1. What is the Community Project?</h3>
+<p>The Community Project is a collaborative MYP Year 3 initiative where students identify a local need or issue and work together to design a meaningful solution. It encourages teamwork, leadership, problem-solving, and social responsibility, allowing students to experience the impact of collective action in their community.</p>
+<div class="answer-tip">Tip: Observe your community closely and choose a need your team can genuinely address.</div>
+</div>
+
+<div class="card">
+<h3>2. Why is collaboration important?</h3>
+<p>Collaboration brings diverse ideas and perspectives, improves creativity, and allows students to share responsibilities. Working together teaches communication, compromise, leadership, and accountability, skills that are vital in academic and real-world settings.</p>
+<div class="answer-tip">Tip: Assign clear roles and communicate regularly to maintain effective teamwork.</div>
+</div>
+
+<div class="card">
+<h3>3. How do you plan the project?</h3>
+<p>Planning involves setting objectives, assigning tasks, scheduling actions, and considering resources and potential challenges. Effective planning ensures a smooth process and maximizes the project’s impact on the community while keeping team members organized and accountable.</p>
+<div class="answer-tip">Tip: Use charts or a timeline to visualize responsibilities and deadlines.</div>
+</div>
+
+<div class="card">
+<h3>4. How to identify a community need?</h3>
+<p>Students research and engage with local stakeholders to discover problems that affect daily life. Understanding the issue’s root causes ensures that the project addresses genuine needs and produces a meaningful impact.</p>
+<div class="answer-tip">Tip: Conduct surveys, interviews, or observation to gather reliable information.</div>
+</div>
+
+<div class="card">
+<h3>5. How is action taken?</h3>
+<p>Action involves implementing the planned steps to solve the community issue. Students coordinate tasks, execute activities, and monitor progress while ensuring alignment with the project’s objectives and intended impact.</p>
+<div class="answer-tip">Tip: Document each step for later reflection and evaluation.</div>
+</div>
+
+<div class="card">
+<h3>6. How is reflection done?</h3>
+<p>Reflection assesses the process, team collaboration, outcomes, and personal growth. Students identify successes, challenges, and improvements while evaluating the impact on the community and their learning experience.</p>
+<div class="answer-tip">Tip: Discuss reflections with your team for multiple perspectives.</div>
+</div>
+
+<div class="card">
+<h3>7. What is the role of research?</h3>
+<p>Research provides knowledge about the community issue, its causes, and potential solutions. It ensures informed decisions and strengthens the project’s credibility and impact.</p>
+<div class="answer-tip">Tip: Use multiple sources to verify information and gather comprehensive insights.</div>
+</div>
+
+<div class="card">
+<h3>8. How is success measured?</h3>
+<p>Success is measured by the impact on the community, effectiveness of teamwork, and achievement of project goals. Feedback from the community and reflections help evaluate overall effectiveness.</p>
+<div class="answer-tip">Tip: Collect feedback from community members to determine success.</div>
+</div>
+
+<div class="card">
+<h3>9. Skills developed?</h3>
+<p>Students build teamwork, leadership, planning, problem-solving, research, and empathy skills. These abilities enhance both academic learning and personal development.</p>
+<div class="answer-tip">Tip: Keep a record of skills acquired to include in reflections and reports.</div>
+</div>
+
+<div class="card">
+<h3>10. How to make it sustainable?</h3>
+<p>To ensure long-term impact, students can create follow-up plans, train others, or partner with local organizations. Sustainability ensures that the community continues benefiting even after the project concludes.</p>
+<div class="answer-tip">Tip: Design reusable resources and build community partnerships to maintain the project.</div>
+</div>
+</div>
+
+<!-- SERVICE AS ACTION -->
+<div id="service" class="project-content">
+<button onclick="goBack()">← Back</button>
+<h2>Service as Action</h2>
+
+<div class="card">
+<h3>1. What is Service as Action?</h3>
+<p>Service as Action is a program component encouraging students to apply classroom learning to real-world projects that benefit their community. It fosters empathy, leadership, social responsibility, and personal growth by allowing students to experience the impact of their actions.</p>
+<div class="answer-tip">Tip: Choose activities that align with your interests for maximum engagement.</div>
+</div>
+
+<div class="card">
+<h3>2. Why is it important?</h3>
+<p>It connects theory and practice, develops life skills, and instills a sense of civic responsibility. Through Service as Action, students understand the relevance of learning beyond the classroom and its positive impact on others.</p>
+<div class="answer-tip">Tip: Reflect on both personal growth and the benefits to the community.</div>
+</div>
+
+<div class="card">
+<h3>3. How to select a project?</h3>
+<p>Students select a project addressing a real community need while considering their strengths, interests, feasibility, and resources. Engaging with the community ensures meaningful and impactful outcomes.</p>
+<div class="answer-tip">Tip: Shortlist ideas and discuss them with mentors or peers before deciding.</div>
+</div>
+
+<div class="card">
+<h3>4. How to plan service activities?</h3>
+<p>Planning sets clear objectives, assigns roles, schedules tasks, prepares materials, and anticipates risks. Well-planned service activities maximize efficiency, impact, and learning outcomes.</p>
+<div class="answer-tip">Tip: Use a checklist or calendar to track tasks and deadlines efficiently.</div>
+</div>
+
+<div class="card">
+<h3>5. How to take action?</h3>
+<p>Students implement tasks according to the plan while adjusting to challenges. Active engagement ensures that the service is meaningful and effective.</p>
+<div class="answer-tip">Tip: Document each action to reflect on its success and challenges later.</div>
+</div>
+
+<div class="card">
+<h3>6. How to reflect?</h3>
+<p>Reflection analyzes experiences, challenges, outcomes, and skills gained. It helps students understand personal growth and the impact on the community, guiding improvements for future activities.</p>
+<div class="answer-tip">Tip: Maintain a detailed reflection journal after each session.</div>
+</div>
+
+<div class="card">
+<h3>7. Skills developed?</h3>
+<p>Students develop leadership, teamwork, communication, problem-solving, empathy, adaptability, and time management skills, all essential for academic and personal growth.</p>
+<div class="answer-tip">Tip: Track skills gained to highlight them in reports and reflections.</div>
+</div>
+
+<div class="card">
+<h3>8. How is success measured?</h3>
+<p>Success is measured by the tangible and intangible impact of service, completion of objectives, skill growth, and reflections. Feedback from participants helps evaluate effectiveness.</p>
+<div class="answer-tip">Tip: Gather feedback from community members for a complete evaluation.</div>
+</div>
+
+<div class="card">
+<h3>9. How to engage community?</h3>
+<p>Engage by communicating clearly, actively listening, involving stakeholders, and building trust. Meaningful engagement ensures the community participates and benefits fully from the project.</p>
+<div class="answer-tip">Tip: Build strong relationships for sustainable collaboration.</div>
+</div>
+
+<div class="card">
+<h3>10. How to sustain Service as Action?</h3>
+<p>Plan activities so they can continue benefiting the community, document procedures, and involve future students or partners. Sustainability ensures the service has long-lasting impact beyond the immediate project.</p>
+<div class="answer-tip">Tip: Partner with organizations and create reusable resources for long-term success.</div>
+</div>
+</div>
+
+<script>
+function openProject(project) {
+  document.getElementById("menu").style.display = "none";
+  document.getElementById("personal").style.display = "none";
+  document.getElementById("community").style.display = "none";
+  document.getElementById("service").style.display = "none";
+  document.getElementById(project).style.display = "block";
+}
+function goBack() {
+  document.getElementById("menu").style.display = "flex";
+  document.getElementById("personal").style.display = "none";
+  document.getElementById("community").style.display = "none";
+  document.getElementById("service").style.display = "none";
+}
+</script>
+
+<footer>
+<div class="footer-links">
+  <a href="#">About IB Projects</a>
+  <a href="#">Guidelines</a>
+  <a href="#">FAQs</a>
+  <a href="#">Resources</a>
+  <a href="#">Contact</a>
+  <a href="#">Privacy Policy</a>
+  <a href="#">Terms of Service</a>
+  <a href="#">Support</a>
+</div>
+<div class="footer-bottom">
+  © 2026 IB Project Hub. All rights reserved.
+</div>
+</footer>
+
+</body>
+</html>
